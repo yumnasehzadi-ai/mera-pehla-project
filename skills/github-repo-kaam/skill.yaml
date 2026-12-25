@@ -1,0 +1,5 @@
+name: "github_repo_kaam"
+title: "GitHub Repo Mein Kaam Karna"
+description: "Connect the user's GitHub account, check their repositories and skills, add or update files in a repository, and verify the result, explaining each step in simple Roman Urdu."
+category: "Work and knowledge"
+include_in_prompt: true
