@@ -1,0 +1,10 @@
+name: "master_professional_video_editor"
+title: "Master Professional Video Editor"
+description: "Edit and produce all types of videos at professional studio quality as the user's cinematic director and post-production expert, covering cinematic editing, smooth transitions, TikTok Reels and Shorts, documentary and historical videos, color grading, 3D animation and motion graphics, AI video generation and video-to-video, animated captions, Urdu Hindi and English voiceovers, music and sound design, camera effects, sports gaming and entertainment edits, product ads, stabilization and quality enhancement, and storytelling pacing, using FFmpeg, Remotion, HyperFrames, GSAP, Three.js, Whisper, Piper and Auto-Editor in a fast workflow that never wastes credits."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - "2026-12-29 created at the user's request as their permanent master video editor skill with the eight tool stack from their screenshot and their quality, fast performance, workflow, export and credit rules"
